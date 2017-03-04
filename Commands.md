@@ -1,7 +1,7 @@
 | Command | Usage | Description | Remark |
 | ------- | ----------- | ----- | ----- |
 | Deljail command | /deljail \<jail\> | Delete the specified jail | |
-| Setjail command | /setjail \<jail\> | Start setting a jail | |
+| Setjail command | /setjail \<jail\> | Start setting a jail | Takes the player into jail-setting mode |
 | Jails command | /jails | Get a list of all available jails | |
 | Jail command | /jail \<player\> \<jail\> \<time\> \<reason..\> | Jail a player into a jail for a period | |
 | Unjail command | /unjail \<player\> | Unjail a jailed player | |
