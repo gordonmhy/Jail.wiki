@@ -34,7 +34,7 @@
 3. Done!
 
 ### Unjailing a player
-1. The target player could be offline (in theory)
+1. The target player could be offline (However, unjailing offline players is NOT RECOMMENDED as there might be issues)
 2. Make sure the target player is jailed
 3. Execute the command '/unjail <player>'
 4. Done! If the player is online, he/she will be teleported to spawn position.
