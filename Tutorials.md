@@ -12,7 +12,7 @@
 ### Removing a jail
 1. Make sure the target jail exists in the server
 2. The prisoners in the target jail will be switched to available jails if possible. Otherwise they will be unjailed.
-3. Execute the command '/deljail <jail>'
+3. Execute the command '/deljail \<jail\>'
 4. Done!
 
 ### Setting a mine
