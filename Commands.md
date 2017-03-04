@@ -9,7 +9,7 @@
 | Switchjail command | /switchjail \<player\> \<jail\> | Switch a specified player to another jail | / |
 | Tpjail command | /tpjail \<jail\> \<player\> | Teleports a player to a jail | / |
 | Bail command | /bail | Bail by paying money | Disabled for servers without compatible economy plugin |
-| Votejail command | /votejail \<player\> |. | / |
+| Votejail command | /votejail \<player\> | Vote a player | A player will be jailed while their votes have exceed a limit |
 | Jailmine command | /jailmine reset\|set\|remove\|check \<jail\> |. | / |
 | Jailsellhand command | /jailsellhand |. | / |
 | Jailresetmine command | /jailresetmine |. | / |
