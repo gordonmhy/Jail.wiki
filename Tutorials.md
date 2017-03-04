@@ -21,8 +21,8 @@
 ### Jailing a player
 1. Make sure the target player is online and he/she is not jailed.
 2. Execute the command '/jail \<player\> \<jail\> \<time\|-i\> \<reason...\>'. 
-- Make sure <jail> is the name of a jail that exists in the server. 
-- Time unit is the one set inside config. If the time unit is 'min' for example, then inserting '5' as \<time\> jails the player for 5 minutes.
-- Inserting '-I' for \<time\> jails the player forever until '/unjail \<player\>' is executed for the player
-- The reason parameter's length is not limited.
+- - Make sure <jail> is the name of a jail that exists in the server. 
+- - Time unit is the one set inside config. If the time unit is 'min' for example, then inserting '5' as \<time\> jails the player for 5 minutes.
+- - Inserting '-I' for \<time\> jails the player forever until '/unjail \<player\>' is executed for the player
+- - The reason parameter's length is not limited.
 3. Done!
