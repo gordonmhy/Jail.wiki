@@ -9,6 +9,12 @@
 6. Tap the remaining corner of the jail structure / 3D area
 7. Done!  Players with '/jail' command permission can now jail players into the jail you've just set!
 
+### Removing a jail
+1. Make sure the target jail exists in the server
+2. The prisoners in the target jail will be switched to available jails if possible. Otherwise they will be unjailed.
+3. Execute the command '/deljail <jail>'
+4. Done!
+
 ### Setting a mine
 1. Make sure the jail you want a mine to be set exists and is configured using '/setjail' command
 2. Make sure there is a 3D area for ores to be placed inside the target jail's structure / 3D area
@@ -26,3 +32,9 @@
 - - Inserting '-I' for \<time\> jails the player forever until '/unjail \<player\>' is executed for the player
 - - The reason parameter's length is not limited.
 3. Done!
+
+### Unjailing a player
+1. The target player could be offline (in theory)
+2. Make sure the target player is jailed
+3. Execute the command '/unjail <player>'
+4. Done! If the player is online, he/she will be teleported to spawn position.
