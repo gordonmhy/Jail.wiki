@@ -1,1 +1,1 @@
-Copyright ©hoyinm14mc 2017
+Copyright © hoyinm14mc 2017
