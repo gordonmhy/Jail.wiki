@@ -1,17 +1,17 @@
 | Command | Usage | Description | Remark |
 | ------- | ----------- | ----- | ----- |
-| Deljail command | /deljail \<jail\> | Delete the specified jail | |
+| Deljail command | /deljail \<jail\> | Delete the specified jail | / |
 | Setjail command | /setjail \<jail\> | Start setting a jail | Takes the player into jail-setting mode |
-| Jails command | /jails | Get a list of all available jails | |
-| Jail command | /jail \<player\> \<jail\> \<time\> \<reason..\> | Jail a player into a jail for a period | |
-| Unjail command | /unjail \<player\> | Unjail a jailed player | |
-| Jailed command | /jailed | Get a list of all jailed players | |
-| Switchjail command | /switchjail \<player\> \<jail\> | Switch a specified player to another jail | |
-| Tpjail command | /tpjail \<jail\> \<player\> | Teleports a player to a jail | |
+| Jails command | /jails | Get a list of all available jails | / |
+| Jail command | /jail \<player\> \<jail\> \<time\> \<reason..\> | Jail a player into a jail for a period | / |
+| Unjail command | /unjail \<player\> | Unjail a jailed player | / |
+| Jailed command | /jailed | Get a list of all jailed players | / |
+| Switchjail command | /switchjail \<player\> \<jail\> | Switch a specified player to another jail | / |
+| Tpjail command | /tpjail \<jail\> \<player\> | Teleports a player to a jail | / |
 | Bail command | /bail | Bail by paying money | Disabled for servers without compatible economy plugin |
-| Votejail command | /votejail \<player\> |. | |
-| Jailmine command | /jailmine reset\|set\|remove\|check \<jail\> |. | |
-| Jailsellhand command | /jailsellhand |. | |
-| Jailresetmine command | /jailresetmine |. | |
-| Jailinfo command | /jailinfo |. | |
-| Prisonerinfo command | /prisonerinfo |. | |
+| Votejail command | /votejail \<player\> |. | / |
+| Jailmine command | /jailmine reset\|set\|remove\|check \<jail\> |. | / |
+| Jailsellhand command | /jailsellhand |. | / |
+| Jailresetmine command | /jailresetmine |. | / |
+| Jailinfo command | /jailinfo |. | / |
+| Prisonerinfo command | /prisonerinfo |. | / |
