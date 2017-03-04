@@ -1,7 +1,7 @@
 | Command | Usage | Description |
 | ------- | ----------- | ----- |
-| Deljail command | /deljail <jail> |  |
-| Setjail command | /setjail <jail> |. |
+| Deljail command | /deljail \<jail\> |  |
+| Setjail command | /setjail jail |. |
 | Jails command |. |. |
 | Jail command |. |. |
 | Unjail command |. |. |
