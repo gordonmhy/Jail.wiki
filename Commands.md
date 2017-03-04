@@ -15,3 +15,4 @@
 | Jailresetmine command | /jailresetmine | Reset the mine in a specified jail | Only for prisoners |
 | Jailinfo command | /jailinfo | Obtain detailed information of a jail | / |
 | Prisonerinfo command | /prisonerinfo | Obtain detailed information of a prisoner | / |
+*\<\> with words inside are parameters of the command.*
