@@ -11,7 +11,7 @@
 | Bail command | /bail | Bail by paying money | Disabled for servers without compatible economy plugin |
 | Votejail command | /votejail \<player\> | Vote a player | A player will be jailed while their votes have exceeded a limit |
 | Jailmine command | /jailmine reset\|set\|remove\|check \<jail\> | Manage the mine inside particular jails | There is 1 mine per jail, so you manipulate the mine by specifying a jail |
-| Jailsellhand command | /jailsellhand |. | / |
-| Jailresetmine command | /jailresetmine |. | / |
-| Jailinfo command | /jailinfo |. | / |
-| Prisonerinfo command | /prisonerinfo |. | / |
+| Jailsellhand command | /jailsellhand | Sell the ores obtained from the mine in a jail | Only for prisoners |
+| Jailresetmine command | /jailresetmine | Reset the mine in a specified jail | Only for prisoners |
+| Jailinfo command | /jailinfo | Obtain detailed information of a jail | / |
+| Prisonerinfo command | /prisonerinfo | Obtain detailed information of a prisoner | / |
