@@ -21,5 +21,5 @@
 | jail.sign.use | players | Players with such permission are allowed to interact and use signs in jails | / |
 | jail.override.restrictions | not assigned for any groups | Players with such permission are excluded from jail anti-escape restrictions | USE WITH *CAUTION*! |
 | jail.uuidcheck.bypass | not assigned for any groups | Players with such permission are excluded from uuid check upon login | USE WITH *CAUTION* |
-| jail.showInOutMessage | players | Players with such permission receive jail enter/leave notification | / |
+| jail.showInOutMessage | players | Players with such permission receive jail enter/leave notification | NOT shown to prisoners anyway |
 *Permission nodes with 'USE WITH CAUTION' remark are extremely dangerous giving access to any players*
